@@ -6,7 +6,7 @@ namespace scripts;
 public partial class CameraController : Node3D
 {
   [Godot.Export]
-  public float MouseSensitivity = 0.002f;
+  public float MouseSensitivity = 0.0015f;
   [Godot.Export]
   public float PitchLimit = 1.4f; // ~80 degres
   private float _pitch = 0f;
@@ -31,14 +31,14 @@ public partial class CameraController : Node3D
 	  this.Rotation = new Godot.Vector3(this._pitch, 0f, 0f);
 	}
 
-	// ESC para liberar o mouse
+	// ESC to release mouse
 	if (@event.IsActionPressed("ui_cancel"))
 	{
 	  this.MouseInWindow = false;
 	  Godot.Input.MouseMode = Input.MouseModeEnum.Visible;
 	}
 
-	// para recapturar o mouse
+	// recapture mouse
 	if (@event is Godot.InputEventMouseButton mouseButton && mouseButton.Pressed)
 	{
 	  this.MouseInWindow = true;
