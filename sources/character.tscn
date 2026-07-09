@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bhdc2fc1o3k8q"]
+
+[ext_resource type="Script" uid="uid://bonbrqwwahpok" path="res://scripts/Character.cs" id="1_vcf3j"]
+[ext_resource type="Script" uid="uid://caoog55pk3y12" path="res://scripts/CameraController.cs" id="2_tyh5v"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h55o8"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_h55o8"]
+
+[node name="PlayerController" type="CharacterBody3D" unique_id=639294651]
+script = ExtResource("1_vcf3j")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=699018506]
+shape = SubResource("CapsuleShape3D_h55o8")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1947008685]
+mesh = SubResource("CapsuleMesh_h55o8")
+
+[node name="CameraController" type="Node3D" parent="." unique_id=568584595]
+script = ExtResource("2_tyh5v")
+
+[node name="Camera3D" type="Camera3D" parent="CameraController" unique_id=1662386319]
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=1589018512]

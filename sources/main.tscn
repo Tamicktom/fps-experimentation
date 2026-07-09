@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cqufp5xt5ehdm"]
+
+[ext_resource type="PackedScene" uid="uid://bhdc2fc1o3k8q" path="res://sources/character.tscn" id="1_o7j4e"]
+
+[node name="Node3D" type="Node3D" unique_id=988677961]
+
+[node name="geometry" type="Node3D" parent="." unique_id=1383727443]
+
+[node name="box" type="CSGBox3D" parent="geometry" unique_id=95043122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1796043, 0)
+use_collision = true
+
+[node name="ground" type="CSGBox3D" parent="geometry" unique_id=1650642850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.47287774, 0)
+use_collision = true
+size = Vector3(10, 1, 10)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1214041063]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 4.4657145, 4.622764)
+
+[node name="PlayerController" parent="." unique_id=639294651 instance=ExtResource("1_o7j4e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4378979, 1.6208441)
